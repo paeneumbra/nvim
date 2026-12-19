@@ -20,13 +20,13 @@ repos:
       - id: detect-private-key
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.13.9
+    rev: v4.20.2
     hooks:
       - id: commitizen
         stages: [commit-msg]
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.22.0
+    rev: v0.25.0
     hooks:
       - id: markdownlint-cli2
         args:
@@ -36,7 +36,7 @@ repos:
         exclude: '^(CHANGELOG.md)$'
 
   - repo: https://github.com/JohnnyMorganz/StyLua
-    rev: v2.4.0
+    rev: v2.7.0
     hooks:
       - id: stylua-system
 
