@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.2.17 (2026-12-19)
+
+### 🧹 Chore
+
+- **prek**: bump prek plugins
+- **extras**: drop ai extras
+
 ## v3.2.16 (2026-04-09)
 
 ### 🧹 Chore
