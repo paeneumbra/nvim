@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.2.18 (2026-12-28)
+
+### 🧹 Chore
+
+- **lazyvim**: bump version
+
 ## v3.2.17 (2026-12-19)
 
 ### 🧹 Chore
